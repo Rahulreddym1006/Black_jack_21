@@ -1,6 +1,9 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
     <head>
-        <link rel="stylesheet" href="style.css">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="/style.css">
         <title>Blackjack</title>
     </head>
     <body>
@@ -8,9 +11,9 @@
         <p id="message-el">Want to play a round?</p>
         <p id="cards-el">Cards:</p>
         <p id="sum-el">Sum:</p>
-        <button onclick="startGame()">START GAME</button>
-        <button onclick="newCard()">NEW CARD</button>
+        <button id="start-btn">START GAME</button>
+        <button id="new-card-btn">NEW CARD</button>
         <p id="player-el"></p>
-        <script src="script.js" defer></script>
+        <script type="module" src="/script.js"></script>
     </body>
 </html>

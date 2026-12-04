@@ -1,14 +1,15 @@
 {
-  "name": "Scrim-s0em7s",
-  "description": "https://scrimba.com/fullstack-path-c0fullstack/~07f",
+  "name": "black-jack-21",
+  "private": true,
+  "type": "module",
+  "description": "Blackjack game (Scrimba Fullstack Path project)",
   "scripts": {
     "start": "vite",
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview"
   },
-  "dependencies": {
-    "vite": "latest"
-  },
-  "devDependencies": {}
+  "devDependencies": {
+    "vite": "^8.4.1"
+  }
 }

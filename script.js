@@ -28,6 +28,7 @@ function getRandomCard() {
 
 function startGame() {
     isAlive = true
+    hasBlackJack = false
     let firstCard = getRandomCard()
     let secondCard = getRandomCard()
     cards = [firstCard, secondCard]
@@ -63,3 +64,8 @@ function newCard() {
         renderGame()        
     }
 }
+
+// The page loads this file as a module (type="module"), so its functions are
+// not global and onclick="..." in the HTML can't see them. Wire the buttons here.
+document.getElementById("start-btn").addEventListener("click", startGame)
+document.getElementById("new-card-btn").addEventListener("click", newCard)
